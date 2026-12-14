@@ -1,0 +1,175 @@
+{
+  "redirects": [
+    {
+      "source": "/emergency-water-damage/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/emergency-water-damage",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/west-plano/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/west-plano",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/legacy-west/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/legacy-west",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/north-plano/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/north-plano",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/central-plano/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/central-plano",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/east-plano/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/east-plano",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/murphy/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/murphy",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/wall-drying/",
+      "destination": "/structural-drying/",
+      "permanent": true
+    },
+    {
+      "source": "/wall-drying",
+      "destination": "/structural-drying/",
+      "permanent": true
+    },
+    {
+      "source": "/moisture-mapping/",
+      "destination": "/structural-drying/",
+      "permanent": true
+    },
+    {
+      "source": "/moisture-mapping",
+      "destination": "/structural-drying/",
+      "permanent": true
+    },
+    {
+      "source": "/cabinet-drying/",
+      "destination": "/structural-drying/",
+      "permanent": true
+    },
+    {
+      "source": "/cabinet-drying",
+      "destination": "/structural-drying/",
+      "permanent": true
+    },
+    {
+      "source": "/hardwood-floor-drying/",
+      "destination": "/structural-drying/",
+      "permanent": true
+    },
+    {
+      "source": "/hardwood-floor-drying",
+      "destination": "/structural-drying/",
+      "permanent": true
+    },
+    {
+      "source": "/crawl-space-drying/",
+      "destination": "/structural-drying/",
+      "permanent": true
+    },
+    {
+      "source": "/crawl-space-drying",
+      "destination": "/structural-drying/",
+      "permanent": true
+    },
+    {
+      "source": "/laundry-overflow/",
+      "destination": "/appliance-leak/",
+      "permanent": true
+    },
+    {
+      "source": "/laundry-overflow",
+      "destination": "/appliance-leak/",
+      "permanent": true
+    },
+    {
+      "source": "/water-heater-leak/",
+      "destination": "/appliance-leak/",
+      "permanent": true
+    },
+    {
+      "source": "/water-heater-leak",
+      "destination": "/appliance-leak/",
+      "permanent": true
+    },
+    {
+      "source": "/ac-overflow/",
+      "destination": "/ceiling-leak/",
+      "permanent": true
+    },
+    {
+      "source": "/ac-overflow",
+      "destination": "/ceiling-leak/",
+      "permanent": true
+    },
+    {
+      "source": "/attic-insulation-drying/",
+      "destination": "/ceiling-leak/",
+      "permanent": true
+    },
+    {
+      "source": "/attic-insulation-drying",
+      "destination": "/ceiling-leak/",
+      "permanent": true
+    },
+    {
+      "source": "/fire-sprinkler-cleanup/",
+      "destination": "/commercial-water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/fire-sprinkler-cleanup",
+      "destination": "/commercial-water-damage/",
+      "permanent": true
+    }
+  ],
+  "trailingSlash": true
+}

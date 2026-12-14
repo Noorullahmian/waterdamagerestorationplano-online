@@ -71,7 +71,7 @@ export default function Page() {
 </p></div><div className="faq-item"><h3>Does insurance pay for water damage restoration?</h3><p>Sudden and accidental water damage is usually covered under standard Texas homeowners policies, minus your deductible. Check your own policy.
 </p></div><div className="faq-item"><h3>Is the plumber&#x27;s bill part of the restoration cost?</h3><p>No. The pipe or tank repair is separate from extraction and drying.
 </p></div><div className="faq-item"><h3>How much does it cost per day to run drying equipment?</h3><p>Equipment is billed per day, and electricity for a typical home setup is usually a modest daily cost.
-</p></div><div className="faq-item"><h3>Will saving my hardwood really cost less?</h3><p>Usually, yes. Mat drying typically costs a fraction of tearing out and replacing a connected wood floor. See <a href="/hardwood-floor-drying/">hardwood floor drying</a>.
+</p></div><div className="faq-item"><h3>Will saving my hardwood really cost less?</h3><p>Usually, yes. Mat drying typically costs a fraction of tearing out and replacing a connected wood floor. See <a href="/structural-drying/">hardwood floor drying</a>.
 </p></div><div className="faq-item"><h3>What is the cheapest way to handle water damage?</h3><p>Act within the first hours: shut off the water, extract it the same day, and dry materials in place before they need replacing.
 </p></div></div></section>
     <section className="block map-sec"><div className="wrap"><h2>Find Us in Plano, TX</h2><iframe className="map-frame" loading="lazy" title="Map of Plano, TX" src="https://www.google.com/maps?q=Plano,%20TX&output=embed"></iframe></div></section>

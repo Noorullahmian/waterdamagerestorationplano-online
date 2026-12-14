@@ -51,7 +51,7 @@ export default function Page() {
 </li></ul></div><figure className="split-fig"><img src="/images/mold-wall-9127236.webp" alt="Close-up of a weathered wall with cracks and green algae, texture details" width="1200" height="800" srcset="/images/mold-wall-9127236-400.webp 400w, /images/mold-wall-9127236-800.webp 800w, /images/mold-wall-9127236.webp 1200w" sizes="(max-width:820px) 90vw, 380px" loading="lazy" decoding="async" /></figure></div></section><section className="block split-sec rev"><div className="wrap split-grid"><div className="split-text"><h2>How to Stop the Mold Clock</h2><p><strong>Stopping mold comes down to six steps, done fast.
 </strong></p><ul><li><strong>Stop the water.</strong><a href="/shut-off-valve/">See the shut-off valve guide</a>.
 </li><li><strong>Get standing water out fast.</strong><a href="/water-extraction/">See water extraction</a>.
-</li><li><strong>Measure, don&#x27;t guess.</strong> Thermal cameras and meters show what&#x27;s still wet. See <a href="/moisture-mapping/">moisture mapping</a>.
+</li><li><strong>Measure, don&#x27;t guess.</strong> Thermal cameras and meters show what&#x27;s still wet. See <a href="/structural-drying/">moisture mapping</a>.
 </li><li><strong>Open hidden spaces.</strong> Baseboards off, small wall ports, cabinet toe-kicks opened, wet insulation removed.
 </li><li><strong>Dry with the right equipment.</strong> Commercial dehumidifiers and air movers running nonstop. See <a href="/structural-drying/">structural drying</a>.
 </li><li><strong>Confirm it&#x27;s dry.</strong> Framing at about 12 to 15% before equipment leaves.

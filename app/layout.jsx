@@ -15,7 +15,7 @@ export default function RootLayout({ children }) {
     <footer className="site-footer"><div className="wrap footer-grid">
       <div><h3>Water Damage Restoration Plano</h3><p>Plano, TX &amp; Collin County<br /><a href="tel:+19724727917">(972) 472-7917</a><br />Open 24/7</p></div>
       <div><h3>Best Services</h3><ul>
-        <li><a href="/emergency-water-damage/">24/7 Emergency Water Damage Cleanup</a></li>
+        <li><a href="/flood-cleanup/">Flood &amp; Storm Water Cleanup</a></li>
         <li><a href="/water-extraction/">Standing Water Extraction</a></li>
         <li><a href="/structural-drying/">Structural Drying</a></li>
         <li><a href="/burst-pipe-cleanup/">Burst &amp; Frozen Pipe Cleanup</a></li>
